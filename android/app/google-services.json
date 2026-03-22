@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "731501531871",
+    "project_id": "exam-ba959",
+    "storage_bucket": "exam-ba959.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731501531871:android:7dd96b528141b2f0174f6a",
+        "android_client_info": {
+          "package_name": "com.example.exam_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731501531871-469lmrr0s23v83ooi79j9bttvatab9cc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKLS1CfJzChigRRHRr3HaM_xB7gl1F-1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731501531871-469lmrr0s23v83ooi79j9bttvatab9cc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
